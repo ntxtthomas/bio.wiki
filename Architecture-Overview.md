@@ -1,5 +1,3 @@
-# Architecture Overview
-
 Reference architecture for both hosting targets. This document doubles as a study reference for the GitHub Actions (GH-200) and AWS SAA-C03 certifications.
 
 ---
